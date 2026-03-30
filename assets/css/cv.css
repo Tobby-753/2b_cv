@@ -1,0 +1,259 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(45deg, #df0484, #050504);
+    padding-top: 50px;
+    padding-bottom: 50px;
+    margin: 0;
+    display: flex;
+    overflow-x: hidden;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.cv {
+    background-color: #eeafe4;
+    display: flex;
+    flex-direction: column;
+    color: white;
+    padding: 20px;
+    width: 210mm;
+    min-height: 297mm;
+    margin: auto;
+    box-sizing: border-box;
+    box-shadow: 0 0 20px rgb(0, 0, 0);
+    page-break-inside: avoid;
+}
+
+.imagebox {
+    width: 200px;
+    height: 200px;
+    overflow: hidden;
+    border: 1px solid #ccc;
+    border-radius: 20%;
+}
+
+img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+.imgtem {
+    flex-grow: 1;
+}
+
+.hd {
+    display: flex;
+    gap: 5px;
+}
+
+.hd p {
+    background-color: #e623a5;
+    padding: 10px;
+    border-radius: 25px;
+}
+
+.header {
+    display: flex;
+    background: linear-gradient(180deg, #e623a5, #000000);
+    padding: 20px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+.headtext {
+    display: flex;
+    flex-grow: 2;
+    flex-direction: column;
+    justify-content: center;
+    color: #fcf9f2;
+    font-size: 20px;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.main {
+    display: flex;
+    gap: 10px;
+    min-height: 200px;
+}
+
+p,
+h4 {
+    padding: 10px;
+}
+
+ul {
+    padding: 10px;
+    padding-left: 35px;
+}
+
+.aside {
+    background: linear-gradient(0deg, #bd0a78, #000000);
+    width: 700px;
+    padding: 20px;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+
+.sum {
+    background: linear-gradient(120deg, #ee7fd6, #ffa4f0);
+    padding: 20px;
+    border-radius: 20px;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+
+.center h3 {
+    color: white;
+    background-color: rgb(0, 0, 0);
+}
+
+.center {
+    margin-top: 10px;
+    color: black;
+    max-width: 400px;
+    min-height: 500px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+
+.maincon {
+    background: linear-gradient(120deg, #ee7fd6, #ffa4f0);
+    padding: 20px;
+    border-radius: 20px;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+
+h3 {
+    display: flex;
+    background-color: #da17a9;
+    color: #000000;
+    padding: 5px;
+    border-radius: 20px;
+    padding-left: 20px;
+}
+
+footer {
+    color: #000000;
+}
+
+.extra {
+    display: flex;
+}
+
+.exskill,
+.exhob {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+#tagline {
+    font-size: 25px;
+}
+
+@media (max-width: 768px) {
+
+    body {
+        margin: 0;
+        padding: 0;
+    }
+
+    .cv {
+        width: 100%;
+        margin: 0;
+        border-radius: 0;
+    }
+
+    .header {
+        text-align: center;
+    }
+
+    .header img,
+    .imagebox {
+        width: 120px;
+        height: 120px;
+        margin-bottom: 10px;
+    }
+
+    .header h1 {
+        font-size: 20px;
+    }
+
+    .hd p {
+        font-size: 10px;
+        padding: 5px;
+    }
+
+    .hd {
+        text-align: center;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .imgtem {
+        display: flex;
+    }
+
+    .headtext h1 {
+        font-size: 22px;
+    }
+
+    #tagline {
+        font-size: 13px;
+        padding: 5px;
+    }
+
+    .main {
+        flex-direction: column;
+    }
+
+    .header {
+        border-bottom-right-radius: 0px;
+    }
+
+    .mainhead,
+    .main,
+    .aside {
+        width: 100%;
+    }
+
+    h3 {
+        font-size: 16px;
+    }
+
+    h4 {
+        font-size: 14px;
+    }
+
+    p,
+    li {
+        font-size: 13px;
+    }
+
+    ul {
+        padding-left: 30px;
+    }
+
+    .footer {
+        text-align: center;
+        font-size: 12px;
+    }
+}
